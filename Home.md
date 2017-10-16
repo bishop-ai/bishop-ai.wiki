@@ -34,4 +34,5 @@ In order for Bishop AI to grow and get smarter, we need developers to help contr
 
 # Community
 As the community grows, we'll add more ways to communicate with members. For now, we are trying out GitQ  
+  
 [![GitQ](https://gitq.com/badge.svg)](https://gitq.com/bishop-ai/bishop-ai)
