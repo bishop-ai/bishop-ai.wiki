@@ -30,9 +30,9 @@ An expectation is a short term intent that takes priority over the rest of the i
 Bishop AI keeps a key value store for storing "memories" set by the server while interacting with a client. These memories can be set and retrieved by triggers when intent is matched. Both an in-memory database (short-term) and JSON datastore (long-term) are used to store memories. While the user is not authenticated, memories are stored in short-term. When a user authenticates, the short-term memory is flushed into long-term and stored in the JSON datastore.
 
 # Contributing to Bishop AI
-In order for Bishop AI to grow and get smarter, we need developers to help contribute to the project. When you're read, please read the [Guide for contributing to Bishop AI](https://github.com/bishop-ai/bishop-ai/blob/master/docs/CONTRIBUTING.md)
+In order for Bishop AI to grow and get smarter, we need developers to help contribute to the project. When you're read, please read the [Guide for contributing to Bishop AI](https://github.com/bishop-ai/bishop-ai/blob/master/docs/CONTRIBUTING.md).
 
 # Community
-As the community grows, we'll add more ways to communicate with members. For now, we are trying out GitQ  
+As the community grows, we'll add more ways to communicate with members. For now, we are trying out GitQ.  
   
 [![GitQ](https://gitq.com/badge.svg)](https://gitq.com/bishop-ai/bishop-ai)
