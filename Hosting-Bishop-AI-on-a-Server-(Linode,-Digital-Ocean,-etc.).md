@@ -4,6 +4,7 @@
 [Install Node and NPM](#install-node-and-npm)  
 [Install and Configure PM2](#install-and-configure-pm2)  
 [Configure Apache2 Proxy](#configure-apache2-proxy)  
+[Configure HTTPS](#configure-https)
 
 ***
 # Overview
@@ -96,3 +97,7 @@ ProxyPassReverse /socket.io/ ws://localhost:3000/socket.io/
 ProxyPass /bishop-ai http://localhost:3000
 ProxyPassReverse /bishop-ai http://localhost:3000
 ```
+
+# Configure HTTPS
+
+After all that work is done, you can add a free SSL certificate from [Let's Encrypt](https://letsencrypt.org/). Checkout the [Certbot](https://certbot.eff.org) site to find instructions for your setup.
