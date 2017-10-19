@@ -101,3 +101,11 @@ ProxyPassReverse /bishop-ai http://localhost:3000
 # Configure HTTPS
 
 After all that work is done, you can add a free SSL certificate from [Let's Encrypt](https://letsencrypt.org/). Checkout the [Certbot](https://certbot.eff.org) site to find instructions for your setup.
+
+To setup the renewal process as a cronjob enter `sudo crontab -e`
+
+Your text editor will open the default crontab which is a text file with some help text in it. Paste in the following line at the end of the file, then save and close it:
+
+```
+15 3 * * * /usr/bin/certbot renew --quiet
+```
